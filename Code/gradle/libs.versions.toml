@@ -127,6 +127,13 @@ core-testing = { group = "com.google.android.play", name = "core-testing", versi
 
 ktor-server-call-logging = { group = "io.ktor", name = "ktor-server-call-logging", version.ref = "ktor" }
 
+# build-logic convention plugin classpath (compileOnly deps of build-logic/convention)
+android-gradlePlugin = { group = "com.android.tools.build", name = "gradle", version.ref = "agp" }
+kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-compiler-gradlePlugin = { group = "org.jetbrains.kotlin", name = "compose-compiler-gradle-plugin", version.ref = "kotlin" }
+ksp-gradlePlugin = { group = "com.google.devtools.ksp", name = "symbol-processing-gradle-plugin", version.ref = "ksp" }
+room-gradlePlugin = { group = "androidx.room", name = "room-gradle-plugin", version.ref = "room" }
+
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
@@ -137,6 +144,14 @@ ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 room = { id = "androidx.room", version.ref = "room" }
 androidDynamicFeature = { id = "com.android.dynamic-feature", version.ref = "agp" }
 mapsplatform-secrets-plugin = { id = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin", version.ref = "secretsPlugin" }
+
+# build-logic convention plugins (implementations live in build-logic/convention)
+runora-android-application = { id = "runora.android.application", version = "unspecified" }
+runora-android-library = { id = "runora.android.library", version = "unspecified" }
+runora-android-compose = { id = "runora.android.compose", version = "unspecified" }
+runora-jvm-library = { id = "runora.jvm.library", version = "unspecified" }
+runora-jvm-ktor = { id = "runora.jvm.ktor", version = "unspecified" }
+runora-android-room = { id = "runora.android.room", version = "unspecified" }
 
 [bundles]
 compose = [
