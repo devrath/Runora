@@ -1,6 +1,5 @@
 plugins {
-    alias(libs.plugins.runora.android.library)
-    alias(libs.plugins.runora.android.compose)
+    alias(libs.plugins.runora.android.feature.ui)
 }
 
 android {

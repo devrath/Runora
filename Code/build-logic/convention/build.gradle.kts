@@ -48,5 +48,9 @@ gradlePlugin {
             id = "runora.android.room"
             implementationClass = "AndroidRoomConventionPlugin"
         }
+        register("androidFeatureUi") {
+            id = "runora.android.feature.ui"
+            implementationClass = "AndroidFeatureUiConventionPlugin"
+        }
     }
 }

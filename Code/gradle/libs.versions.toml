@@ -152,6 +152,7 @@ runora-android-compose = { id = "runora.android.compose", version = "unspecified
 runora-jvm-library = { id = "runora.jvm.library", version = "unspecified" }
 runora-jvm-ktor = { id = "runora.jvm.ktor", version = "unspecified" }
 runora-android-room = { id = "runora.android.room", version = "unspecified" }
+runora-android-feature-ui = { id = "runora.android.feature.ui", version = "unspecified" }
 
 [bundles]
 compose = [
