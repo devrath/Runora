@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.runora.android.application)
     alias(libs.plugins.runora.android.compose)
+    alias(libs.plugins.runora.jvm.ktor)
     alias(libs.plugins.mapsplatform.secrets.plugin)
 }
 
@@ -32,6 +33,8 @@ dependencies {
 
     // Crypto
     implementation(libs.androidx.security.crypto.ktx)
+
+    implementation(libs.bundles.koin)
 
     api(libs.core)
 
