@@ -1,5 +1,6 @@
-package com.istudio.runora.core.data
+package com.istudio.runora.core.data.networking
 
+import com.istudio.runora.core.data.BuildConfig
 import com.istudio.runora.core.domain.util.DataError
 import com.istudio.runora.core.domain.util.Result
 import io.ktor.client.HttpClient
