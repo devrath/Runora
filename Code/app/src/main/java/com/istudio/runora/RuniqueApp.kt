@@ -1,6 +1,12 @@
 package com.istudio.runora
 
 import android.app.Application
+import com.istudio.runora.auth.data.di.authDataModule
+import com.istudio.runora.auth.presentation.di.authViewModelModule
+import com.istudio.runora.di.appModule
+import org.koin.android.ext.koin.androidContext
+import org.koin.android.ext.koin.androidLogger
+import org.koin.core.context.startKoin
 import timber.log.Timber
 
 class RuniqueApp: Application() {
@@ -11,7 +17,7 @@ class RuniqueApp: Application() {
             Timber.plant(Timber.DebugTree())
         }
 
-       /* startKoin {
+        startKoin {
             androidLogger()
             androidContext(this@RuniqueApp)
             modules(
@@ -19,6 +25,6 @@ class RuniqueApp: Application() {
                 authViewModelModule,
                 appModule
             )
-        }*/
+        }
     }
 }

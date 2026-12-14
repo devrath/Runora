@@ -1,4 +1,6 @@
 package com.istudio.runora.di
 
-class AppModule {
+import org.koin.dsl.module
+
+val appModule = module {
 }
