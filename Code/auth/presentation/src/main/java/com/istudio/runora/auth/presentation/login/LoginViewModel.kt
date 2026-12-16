@@ -3,18 +3,21 @@ package com.istudio.runora.auth.presentation.login
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.istudio.runora.auth.domain.AuthRepository
 import com.istudio.runora.auth.domain.UserDataValidator
+import com.istudio.runora.auth.presentation.R
 import com.istudio.runora.core.domain.util.DataError
+import com.istudio.runora.core.domain.util.Result
 import com.istudio.runora.core.presentation.ui.UiText
+import com.istudio.runora.core.presentation.ui.asUiText
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.launch
-import com.istudio.runora.auth.presentation.R
 
 class LoginViewModel(
     private val authRepository: AuthRepository,
@@ -28,7 +31,10 @@ class LoginViewModel(
     val events = eventChannel.receiveAsFlow()
 
     init {
-        combine(state.email.textAsFlow(), state.password.textAsFlow()) { email, password ->
+        combine(
+            snapshotFlow { state.email.text },
+            snapshotFlow { state.password.text }
+        ) { email, password ->
             state = state.copy(
                 canLogin = userDataValidator.isValidEmail(
                     email = email.toString().trim()
