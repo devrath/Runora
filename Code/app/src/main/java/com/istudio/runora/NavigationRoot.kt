@@ -1,6 +1,5 @@
 package com.istudio.runora
 
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
@@ -10,7 +9,8 @@ import androidx.navigation.navigation
 import com.istudio.runora.auth.presentation.intro.IntroScreenRoot
 import com.istudio.runora.auth.presentation.login.LoginScreenRoot
 import com.istudio.runora.auth.presentation.register.RegisterScreenRoot
-import com.istudio.runora.run.presentation.RunOverviewScreenRoot
+import com.istudio.runora.run.presentation.active_run.ActiveRunScreenRoot
+import com.istudio.runora.run.presentation.run_overview.RunOverviewScreenRoot
 
 @Composable
 fun NavigationRoot(
@@ -87,6 +87,9 @@ private fun NavGraphBuilder.runGraph(navController: NavHostController) {
     ) {
         composable("run_overview") {
             RunOverviewScreenRoot()
+        }
+        composable("active_run") {
+            ActiveRunScreenRoot()
         }
     }
 }

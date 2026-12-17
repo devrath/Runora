@@ -1,4 +1,4 @@
-package com.istudio.runora.run.presentation
+package com.istudio.runora.run.presentation.run_overview
 
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -20,6 +20,7 @@ import com.istudio.runora.core.presentation.designsystem.components.RuniqueScaff
 import com.istudio.runora.core.presentation.designsystem.components.RuniqueToolbar
 import com.istudio.runora.core.presentation.designsystem.components.util.DropDownItem
 import com.istudio.runora.core.presentation.designsystem.components.RuniqueFloatingActionButton
+import com.istudio.runora.run.presentation.R
 import org.koin.androidx.compose.koinViewModel
 
 @Composable
