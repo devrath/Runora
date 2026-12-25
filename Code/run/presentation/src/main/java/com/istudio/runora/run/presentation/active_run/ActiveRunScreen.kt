@@ -65,7 +65,7 @@ private fun ActiveRunScreen(
 
         val activity = context as ComponentActivity
         val showLocationRationale = activity.shouldShowLocationPermissionRationale()
-        val showNotificationRationale  = activity.shouldShowNotificationPermissionRationale()
+        val showNotificationRationale = activity.shouldShowNotificationPermissionRationale()
 
         onAction(
             ActiveRunAction.SubmitLocationPermissionInfo(
